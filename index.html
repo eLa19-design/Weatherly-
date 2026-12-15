@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Weather App | Rodela</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="weather-container">
+
+        <header class="header">
+            <div>
+                <h1>Weatherly ☁️</h1>
+                <p>Your daily weather companion</p>
+            </div>
+            <span class="location-icon">🌍</span>
+        </header>
+
+        <section class="search-box">
+            <input
+                type="text"
+                id="cityInput"
+                placeholder="Search city... e.g. Dhaka"
+                autocomplete="off"
+            >
+            <button id="searchBtn">Search</button>
+        </section>
+
+        <p id="statusMessage" class="status"></p>
+
+        <section class="current-weather">
+
+            <div class="weather-top">
+                <div>
+                    <p class="small-label">CURRENT WEATHER</p>
+                    <h2 id="cityName">Dhaka</h2>
+                    <p id="countryName">Bangladesh</p>
+                    <p id="currentDate">Loading date...</p>
+                </div>
+
+                <div class="weather-icon" id="weatherIcon">
+                    ⛅
+                </div>
+            </div>
+
+            <div class="temperature-row">
+                <h3 id="temperature">--°C</h3>
+
+                <div>
+                    <p id="weatherDescription">Loading...</p>
+                    <p id="feelsLike">Feels like --°C</p>
+                </div>
+            </div>
+
+            <div class="weather-details">
+
+                <div class="detail-card">
+                    <span>💧</span>
+                    <div>
+                        <p>Humidity</p>
+                        <h4 id="humidity">--%</h4>
+                    </div>
+                </div>
+
+                <div class="detail-card">
+                    <span>💨</span>
+                    <div>
+                        <p>Wind Speed</p>
+                        <h4 id="windSpeed">-- km/h</h4>
+                    </div>
+                </div>
+
+                <div class="detail-card">
+                    <span>🌡️</span>
+                    <div>
+                        <p>Pressure</p>
+                        <h4 id="pressure">-- hPa</h4>
+                    </div>
+                </div>
+
+                <div class="detail-card">
+                    <span>☁️</span>
+                    <div>
+                        <p>Cloud Cover</p>
+                        <h4 id="cloudCover">--%</h4>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="unit-box">
+                <span>Temperature Unit</span>
+                <button id="unitBtn">Switch to °F</button>
+            </div>
+
+        </section>
+
+        <section class="forecast-section">
+            <h2>5-Day Forecast</h2>
+
+            <div id="forecastList" class="forecast-list">
+                <p>Loading forecast...</p>
+            </div>
+        </section>
+
+        <footer>
+            <p>Made with ❤️ by Rodela</p>
+            <p>Weather data by Open-Meteo</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
